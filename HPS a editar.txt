@@ -1,0 +1,12 @@
+1. config/Database.php || routes.php || congig.php 
+2. controllers/ Mascota.php
+3. models/mascotas_model.php
+4. views/mascotas/form.php || index.php
+
+palabra== Cambiado
+
+tabla= mascota
+3 atributos 
+id int autoincrement primarykey
+nombre varchar
+raza varchar
